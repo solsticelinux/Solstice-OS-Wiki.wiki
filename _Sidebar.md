@@ -10,4 +10,4 @@
 <h3><a href="About Solstice OS">About Solstice OS</h3>
 </div>
 
-<h4><a href="What is Solstice OS?">What is Solstice OS?</h3>
+<h4><a href="What is Solstice OS">What is Solstice OS?</h3>
