@@ -12,3 +12,7 @@
 
 <h4><a href="What is Solstice OS">What is Solstice OS?</h4>
 <h4><a href="Our Philosophy">Our Philosophy</h4>
+
+<!--- Guides, how to's, troubleshooting, etc --->
+<div align='center'>
+<h3><a href="Getting Started">Getting Started</h3>
