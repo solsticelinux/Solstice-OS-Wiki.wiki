@@ -22,4 +22,4 @@
 </div>
 
 <h4><a href="Setting up Solstice OS">Setting up Solstice OS</h4>
-<h4><a href="Using Solqm">Using Solqm</h4>
+<h4><a href="Using Solpm">Using Solpm</h4>
