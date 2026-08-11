@@ -3,4 +3,4 @@
 This chapter covers how Solstice OS works and its philosophy. It also contains information about the major contributors and maintainers.
 
 <h3><a href="What-is-Solstice-OS">A. What is Solstice OS?</h3>
-<h3><a href="Our Team">C. Our Team</h3>
+<h3><a href="Our Team">B. Our Team</h3>
