@@ -2,7 +2,7 @@
 <h1><a href="About Solstice OS">💖 About Solstice OS 💖</h1>
 
 <h3><a href="What-is-Solstice-OS">A. What is Solstice OS?</h3>
-<h3><a href="Our Team">C. Our Team</h3>
+<h3><a href="Our Team">B. Our Team</h3>
 
 ***
 
