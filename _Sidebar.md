@@ -18,7 +18,7 @@
 
 <!--- Guides, how to's, troubleshooting, etc --->
 <div align='center'>
-<h3><a href="Getting Started">Getting Started</h3>
+<h3><a href="Getting Started">➡️ Getting Started ⬅️</h3>
 </div>
 
 <h4><a href="Setting up Solstice OS">Setting up Solstice OS</h4>
